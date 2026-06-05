@@ -1,0 +1,27 @@
+header{
+
+    background-color: black;
+
+
+}
+
+nav ul{
+
+    display: flex
+}
+
+nav li{
+
+    color: white;
+    padding: 10px;
+
+}
+
+p{
+
+    font-family: 'Courier New', Courier, monospace;
+    border: 2px green;
+    padding: 10px;
+    border-radius: 5px;
+
+}
