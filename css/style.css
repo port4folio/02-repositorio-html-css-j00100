@@ -1,3 +1,13 @@
+body{
+
+    margin: 0px;
+    font-family: "Zen Dots", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    
+
+}
+
 header{
 
     background-color: black;
@@ -7,7 +17,10 @@ header{
 
 nav ul{
 
-    display: flex
+    display: flex;
+    list-style: none;
+    gap: 10px;
+    margin: 0px;
 }
 
 nav li{
@@ -17,6 +30,21 @@ nav li{
 
 }
 
+nav a{
+
+    text-decoration: none;
+    color: white
+
+}
+
+li:hover{
+
+    background-color: grey;
+}
+main{
+
+    padding: 0px 10px;
+}
 p{
 
     font-family: 'Courier New', Courier, monospace;
