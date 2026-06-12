@@ -45,11 +45,35 @@ main{
 
     padding: 0px 10px;
 }
+
+
 p{
 
-    font-family: 'Courier New', Courier, monospace;
+    font-family: "Zen Dots", sans-serif;
+    font-weight: 400;
+    font-style: normal;
     border: 2px green;
     padding: 10px;
     border-radius: 5px;
+
+}
+
+.p1{
+
+    text-align: justify;
+    padding: 250px;
+    word-spacing: 5px;
+    letter-spacing: 5px;
+    font-size: 20px;
+    box-shadow: 10px 10px, -10px -10px color grey;
+    background-image: url("../images/589e1409b4bc80e0b5ba99538251d66c.jpg"), url("../images/589e1409b4bc80e0b5ba99538251d66c.jpg"), url("../images/589e1409b4bc80e0b5ba99538251d66c.jpg"), url("../images/589e1409b4bc80e0b5ba99538251d66c.jpg");
+    background-position: top left, top right, bottom left, bottom right;
+}
+
+#id_bienvenida{
+
+    font-size: 35px;
+    text-align: center;
+    padding: 30px;
 
 }
